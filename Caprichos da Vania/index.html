@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Css/head.css">
+    <link rel="stylesheet" href="Css/carrocel.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <title>Caprichos da Vania</title>
+
+   <header>
+     
+    <div class="header-top">
+
+        <!-- LOGO -->
+        <div class="logo-header">
+         <img src="logo250px.png" alt="logo">
+                  
+        </div>    
+
+        <!-- BUSCA -->
+        <div class="search-box">
+            <input type="text" placeholder="Buscar...">
+            <i>🔍</i>
+        </div>
+
+        <!-- ICONES -->
+        <div class="header-icons">
+            <div>📞</div>
+            <div>👤</div>
+            <div class="cart">
+                🛍️
+                <span>0</span>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MENU -->
+
+     
+    <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    <nav class="navbar">
+         <ul>
+            <li><a href="#" onclick="Mostrarsecao('bolos')">Inicio</a> 
+            
+              <section id="bolos" class="secao-produto" hidden>...</section>
+            </li>
+
+            <li><a href="#" onclick="Mostrarsecao('chocolates')">Sobre nós</a>
+     
+        <section id="chocolates" class="secao-produto" hidden>...</section>
+            </li>
+
+
+
+            <li><a href="#" onclick="Mostrarsecao('sobremesas')">BOLOS E SOBREMESAS</a>
+            <section id="sobremesas" class="secao-produto" hidden>...</section>
+          </li>
+            <li><a href="#" >CHOCOLATES</a></li>
+            <li><a href="#" >Sabores de bolo</a></li>
+            <li><a href="#" >FESTAS Na Caixa</a></li>
+            <li><a href="#" >PERSONALIZADOS & Topo</a></li>
+        </ul>
+    </nav>
+    
+
+
+
+</header>
+
+</head>
+  
+<body>
+
+
+<section id="carr,osselCortes" class="carousel slide container-fluid p-0" data-bs-ride="carousel">
+  <div class="carousel-inner">
+    
+    <div class="carousel-item active" data-bs-interval="3000">
+      <div class="d-flex justify-content-center gap-2 px-2">
+        <img src="../img/Bolo1carrocel.jpeg" class="galeria-img" alt=" Bolo1 ">
+        <img src="../Bolo2carrocel.jpeg.jpeg" class="galeria-img" alt="Bolo2">
+        <img src="../Bolo3carrocel.jpeg.jpeg" class="galeria-img" alt="Bolo3">
+        
+        <img src="../Bolo4carrocel.jpeg.jpeg" class="galeria-img d-none d-md-block" alt="Bolo5">
+        <img src="../Bolo5carrocel.jpeg.jpeg" class="galeria-img d-none d-md-block" alt="Bolo5">
+      </div>
+    </div>
+
+    <div class="carousel-item" data-bs-interval="3000">
+      <div class="d-flex justify-content-center gap-2 px-2">
+        <img src="../Bolocarrocel6.jpeg" class="galeria-img" alt="Bolo6">
+        <img src="../Bolocarrocel7.jpeg" class="galeria-img" alt="Bolo7">
+        <img src="../Bolocarrocel8.jpeg" class="galeria-img" alt="Bolo8">
+        <img src="../Bolocarrocel9.jpeg" class="galeria-img" alt="Bolo9">
+    
+        <img src="../Bolocarrocel10.jpeg" class="galeria-img" alt="Bolo10">
+    
+    
+      </div>
+    </div>
+
+  </div>
+</section>
+ 
+  <div class="sobremim"><strong>Sobre mim</strong></div>
+
+
+<section class="parallax-section d-flex align-items-center text-white">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h1 class="display-4 fw-bold mb-3">Título Impactante</h1>
+        <p class="lead mb-4">
+          Descreva sobre você aki, digite seu serviços.
+        </p>
+        <a href="#" class="btn btn-danger btn-lg">Saiba Mais</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="container my-5">
+
+  <div class="p-4 mb-4 rounded-4" style="background:#cfe0eb;">
+    <h2 class="fw-bold">Linha Comemorar</h2>
+    <p class="mb-0">
+      Ideal para aniversários, eventos e comemorações.
+      Todos os bolos são montados no dia programado do pedido, trabalhamos com agendamento.
+      Pedido minimo apartir de R$ <strong>100</strong>
+    </p>
+  </div>
+
+  <div class="row g-4">
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm position-relative" data-nome="Comemore com Morangos - Tam P" data-preco="120">
+        <div class="row g-0 align-items-center p-3">
+          <div class="col-3">
+            <img src="../bolocard140px.jpeg" class="img-fluid rounded object-fit-cover" style="aspect-ratio: 1/1;" alt="Bolo Morango">
+          </div>
+          <div class="col-9 ps-3">
+            <h6 class="fw-bold mb-1">Comemore com Morangos - Tam P</h6>
+            <p class="small text-muted mb-2">Um bolo ideal para aniversários e comemorações.</p>
+            <strong>R$ 120,00</strong>
+          </div>
+        </div>
+        <button class="btn btn-light rounded-circle shadow position-absolute bottom-0 end-0 m-3 add-btn" style="width:40px;height:40px;">+</button>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm position-relative" data-nome="Comemore Brigadeiro - Tam P" data-preco="120">
+        <div class="row g-0 align-items-center p-3">
+          <div class="col-3">
+            <img src="../card2140px.jpeg" class="img-fluid rounded object-fit-cover" style="aspect-ratio: 1/1;" alt="Bolo Brigadeiro">
+          </div>
+          <div class="col-9 ps-3">
+            <h6 class="fw-bold mb-1">Comemore Brigadeiro - Tam P</h6>
+            <p class="small text-muted mb-2">Um bolo ideal para aniversários e comemorações.</p>
+            <strong>R$ 120,00</strong>
+          </div>
+        </div>
+        <button class="btn btn-light rounded-circle shadow position-absolute bottom-0 end-0 m-3 add-btn" style="width:40px;height:40px;">+</button>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm position-relative" data-nome="Comemore Ninho com Nutella - Tam P" data-preco="140">
+        <div class="row g-0 align-items-center p-3">
+          <div class="col-3">
+            <img src="../card3140px.jpeg" class="img-fluid rounded object-fit-cover" style="aspect-ratio: 1/1;" alt="Bolo Ninho">
+          </div>
+          <div class="col-9 ps-3">
+            <h6 class="fw-bold mb-1">Comemore com Bolo de Ninho</h6>
+            <p class="small text-muted mb-2">O queridinho: massa fofinha com recheio cremoso.</p>
+            <strong>R$ 140,00</strong>
+          </div>
+        </div>
+        <button class="btn btn-light rounded-circle shadow position-absolute bottom-0 end-0 m-3 add-btn" style="width:40px;height:40px;">+</button>
+      </div>
+    </div>
+
+    </div> 
+  
+  <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm position-relative" data-nome="Comemore com Bolo de Ninho" data-preco="140">
+        <div class="row g-0 align-items-center p-3">
+          <div class="col-3">
+            <img src="../card4140px.jpeg" class="img-fluid rounded object-fit-cover" style="aspect-ratio: 1/1;" alt="Bolo Ninho">
+          </div>
+          <div class="col-9 ps-3">
+            <h6 class="fw-bold mb-1">Comemore com Bolo de chocolate</h6>
+            <p class="small text-muted mb-2">O queridinho: massa fofinha com recheio cremoso.</p>
+            <strong>R$ 140,00</strong>
+          </div>
+        </div>
+        <button class="btn btn-light rounded-circle shadow position-absolute bottom-0 end-0 m-3 add-btn" style="width:40px;height:40px;">+</button>
+      </div>
+    </div>
+
+    </div>
+    <div class="col-md-6 col-lg-4">
+      <div class="card h-100 shadow-sm position-relative" data-nome="Comemore Ninho com Nutella - Tam P" data-preco="140">
+        <div class="row g-0 align-items-center p-3">
+          <div class="col-3">
+            <img src="../card5140px.jpeg" class="img-fluid rounded object-fit-cover" style="aspect-ratio: 1/1;" alt="Bolo Ninho">
+          </div>
+          <div class="col-9 ps-3">
+            <h6 class="fw-bold mb-1">Comemore Ninho com Nutella </h6>
+            <p class="small text-muted mb-2">O queridinho: massa fofinha com recheio cremoso.</p>
+            <strong>R$ 140,00</strong>
+          </div>
+        </div>
+        <button class="btn btn-light rounded-circle shadow position-absolute bottom-0 end-0 m-3 add-btn" style="width:40px;height:40px;">+</button>
+      </div>
+    </div>
+
+    </div>
+  </section>
+
+<button class="btn btn-dark btn-carrinho-flutuante shadow-lg"
+        data-bs-toggle="offcanvas"
+        data-bs-target="#carrinhoCanvas">
+
+  🛒 Ver Carrinho
+  <span id="qtdCarrinho" class="badge bg-danger ms-2">0</span>
+
+</button>
+
+
+<div class="offcanvas offcanvas-end" tabindex="-1" id="carrinhoCanvas">
+  <div class="offcanvas-header">
+    <h5 class="offcanvas-title">Seu Pedido</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+
+  <div class="offcanvas-body">
+    <ul class="list-group mb-3" id="listaCarrinho"></ul>
+
+    <h6>Total: R$ <span id="totalCarrinho">0.00</span></h6>
+
+    <button id="enviarPedido" class="btn btn-success w-100 mt-3">
+      Enviar Pedido via WhatsApp
+    </button>
+  </div>
+</div>
+
+</section>
+
+<div id="mensagemCarrinho" class="alert alert-success position-fixed top-0 end-0 m-4 d-none" style="z-index:2000;">
+  Produto adicionado ao carrinho
+</div>
+
+<footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+
+  <div class="col-md-4 d-flex align-items-center">
+    <a href="/" class="me-2 text-decoration-none">
+    </a>
+    <span class="text-body-secondary">© 2025 Company, Inc</span>
+  </div>
+
+  <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+    
+    <li class="ms-3">
+      <a class="text-body-secondary" href="https://www.instagram.com/vania.ap_souza01/" target="_blank" rel="nonpener noreferrer">
+        <i class="bi bi-instagram fs-4"></i>
+      </a>
+    </li>
+
+    <li class="ms-3">
+      <a class="text-body-secondary" href="#" target="_blank" rel="nonpener noreferrer">
+        <i class="bi bi-facebook fs-4"></i>
+      </a>
+    </li>
+
+  </ul>
+
+</footer>
+
+    
+
+<script>
+
+
+ function toggleMenu(){
+  document.querySelector(".navbar ul").classList.toggle("active");
+ }
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  function Mostrarsecao(id){
+
+    const secoes = document.querySelectorAll(".secao-produto")
+    secoes.forEach(secao => {
+     secao.hidden =  true;
+
+    });
+   document.getElementById(id).hidden = false;
+  }
+</script>
+
+
+<script>
+let carrinho = [];
+
+const lista = document.getElementById("listaCarrinho");
+const totalSpan = document.getElementById("totalCarrinho");
+
+// ADICIONAR PRODUTO
+document.querySelectorAll(".add-btn").forEach(botao => {
+
+  botao.addEventListener("click", function() {
+
+    const card = this.closest(".card");
+    const nome = card.dataset.nome;
+    const preco = parseFloat(card.dataset.preco);
+    mostrarMensagem(nome + " Foi adcionado ao carrinho")
+
+    carrinho.push({ nome, preco });
+    atualizarCarrinho();
+
+  });
+
+});
+
+// Mensagem para adcionar produto
+
+function mostrarMensagem(texto){
+const msg = document.getElementById("mensagemCarrinho");
+msg.textContent = texto;
+msg.classList.remove("d-none")
+setTimeout(() => {
+    msg.classList.add("d-none");
+  }, 1000); // 2 segundos
+}
+
+
+
+// ATUALIZA TELA DO CARRINHO
+function atualizarCarrinho() {
+
+  lista.innerHTML = "";
+  let total = 0;
+
+  carrinho.forEach((item, index) => {
+
+    total += item.preco;
+
+    lista.innerHTML += `
+      <li class="list-group-item d-flex justify-content-between align-items-center">
+        <div>
+          <strong>${item.nome}</strong><br>
+          R$ ${item.preco.toFixed(2)}
+        </div>
+        <button class="btn btn-sm btn-danger" onclick="removerItem(${index})">
+          ❌
+        </button>
+      </li>
+
+    `;
+    document.getElementById("qtdCarrinho").innerText = carrinho.length;
+
+
+
+  });
+
+
+
+  totalSpan.innerText = total.toFixed(2);
+}
+
+// REMOVER ITEM
+function removerItem(index) {
+  carrinho.splice(index, 1);
+  atualizarCarrinho();
+}
+
+// ENVIAR WHATSAPP
+document.getElementById("enviarPedido").addEventListener("click", function() {
+
+  if (carrinho.length === 0) {
+    alert("Seu carrinho está vazio.");
+    return;
+  }
+
+  let mensagem = "Olá! Gostaria de fazer o seguinte pedido:%0A%0A";
+  let total = 0;
+
+  carrinho.forEach((item, index) => {
+    mensagem += `${index + 1}. ${item.nome} - R$ ${item.preco.toFixed(2)}%0A`;
+    total += item.preco;
+  });
+
+  mensagem += `%0ATotal: R$ ${total.toFixed(2)}`;
+
+  const telefone = "5511964943272"; // 🔴 Trocar
+  const url = `https://wa.me/${telefone}?text=${mensagem}`;
+
+  window.open(url, "_blank");
+});
+</script>
+
+
+
+</body>
+
+</html>
