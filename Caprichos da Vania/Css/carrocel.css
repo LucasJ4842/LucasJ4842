@@ -1,0 +1,44 @@
+.galeria-scroll {
+  padding: 20px 16px;
+  background: #fff;
+  scroll-snap-type: x mandatory;
+  -webkit-overflow-scrolling: touch;
+}
+
+.galeria-item {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+}
+
+.galeria-item img {
+  width: 260px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Configuração Geral das Imagens do Carrossel */
+.galeria-img {
+    /* No celular: 3 imagens (aprox. 31% cada + espaço do gap) */
+    width: 31%; 
+    height: 180px; 
+    object-fit: cover; /* Mantém o enquadramento sem esticar */
+    object-position: top; /* Foca no corte de cabelo */
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    display: block;
+}
+
+/* Suaviza a transição do slide do Bootstrap */
+.carousel-item {
+    transition: transform 0.8s ease-in-out !important;
+}
+
+/* Configuração para Computador (Desktop) */
+@media (min-width: 768px) {
+    .galeria-img {
+        /* No PC: 5 imagens (aprox. 19% cada) */
+        width: 19%; 
+        height: 350px; /* Altura maior para o site */
+    }
+}
