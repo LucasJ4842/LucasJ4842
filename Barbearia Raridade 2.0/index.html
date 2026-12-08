@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Raridade — Estilo, Precisão & Tradição</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-inner">
+            <nav class="nav-links" aria-label="Navegação principal">
+                <a href="#galeria">Cortes</a>
+                <a href="#servicos">Serviços</a>
+                <a href="#sobre">Sobre</a>
+            </nav>
+
+            <a href="#" class="brand" aria-label="Página inicial">
+                <img src="imagens/icone.png" alt="Logo da Barbearia" class="brand-logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <span class="brand-fallback">
+                    <i class="fa-solid fa-scissors"></i>
+                </span>
+            </a>
+
+            <div class="nav-actions">
+                <button type="button" class="btn btn-primary btn-sm" data-open-modal>
+                    Agendar agora
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow">Barbearia Raridade • Precisão & Acabamento</span>
+                    <h1>Seu visual alinhado com presença e atitude.</h1>
+                    <p>
+                        Do clássico social ao degradê navalhado e luzes, cada atendimento é feito com técnica,
+                        atenção aos detalhes e ambiente pensado para você relaxar.
+                    </p>
+                    <div class="hero-cta">
+                        <button type="button" class="btn btn-primary" data-open-modal>
+                            <i class="fa-regular fa-calendar-check"></i> Reservar horário
+                        </button>
+                        <a href="#servicos" class="btn btn-ghost">Ver tabela de preços</a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="hero-badge">Atendimento com hora marcada</div>
+                    <ul class="hero-highlights">
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Acabamento na navalha e degradê limpo</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Preços transparentes direto no menu</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-check"></i>
+                            <span>Confirmação rápida pelo WhatsApp</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="galeria" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Portfólio Visual</span>
+                    <h2>Cortes e estilos em destaque</h2>
+                    <p>Referências reais do estúdio</p>
+                </div>
+
+                <div class="gallery-grid">
+                    <article class="gallery-card">
+                        <div class="gallery-media">
+                            <img src="imagens/corte5.jpeg" alt="Corte 1 ">
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Degradê & Acabamento</h3>
+                            <span>Transição suave e contorno definido</span>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <div class="gallery-media">
+                                <img src="imagens/corte4.jpg" alt="Corte 1 ">
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Clássico & Social</h3>
+                            <span>Caimento limpo para o dia a dia</span>
+                        </div>
+                    </article>
+
+                    <article class="gallery-card">
+                        <div class="gallery-media">
+                          <img src="imagens/f7ffd1b94727557585873fda0f791fa7.jpg" alt="Corte 1 ">
+                        </div>
+                        <div class="gallery-caption">
+                            <h3>Luzes & Textura</h3>
+                            <span>Visual moderno com destaque no topo</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">Tabela de Serviços</span>
+                    <h2>Preços claros, sem surpresas</h2>
+                    <p>Escolha o serviço desejado para já iniciar o seu agendamento.</p>
+                </div>
+
+                <div class="services-list">
+                    <div class="service-row">
+                        <div class="service-info">
+                            <h3>Corte Social</h3>
+                            <p>Alinhamento tradicional na máquina e tesoura com finalização.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 45</span>
+                            <button type="button" class="btn btn-outline btn-sm" data-service="Corte Social (R$ 45)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="service-row">
+                        <div class="service-info">
+                            <h3>Corte Degradê</h3>
+                            <p>Fade gradual com acabamento limpo nas laterais e nuca.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 50</span>
+                            <button type="button" class="btn btn-outline btn-sm" data-service="Corte Degradê (R$ 50)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="service-row">
+                        <div class="service-info">
+                            <h3>Corte e Alisante</h3>
+                            <p>Visual renovado com corte sob medida e alinhamento capilar. Reduz o frizz e o volume, deixando os fios mais lisos, macios e fáceis de modelar.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 95</span>
+                            <button type="button" class="btn btn-outline btn-sm" data-service="Corte e Alisante (R$ 95)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="service-row featured">
+                        <div class="service-info">
+                            <h3>Corte com Luzes</h3>
+                            <p>Coloração/descoloração com efeito de luzes e finalização completa.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 95</span>
+                            <button type="button" class="btn btn-primary btn-sm" data-service="Corte com Luzes (R$ 95)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+             
+                <div class="service-row">
+                        <div class="service-info">
+                            <h3>Corte Infantil</h3>
+                            <p>Corte personalizado na tesoura ou máquina, realizado com paciência, cuidado e atenção especial para garantir o conforto das crianças.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 40</span>
+                            <button type="button" class="btn btn-outline btn-sm" data-service="Corte Infantil (R$ 40)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>               
+                </div>
+                  <div class="service-row">
+                        <div class="service-info">
+                            <h3>Corte e nevou</h3>
+                            <p>Visual marcante e moderno com corte sob medida e platinado completo ("nevou"). Procedimento realizado com técnica segura e matização para um branco/cinza impecável sem aspecto amarelado.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 160</span>
+                            <button type="button" class="btn btn-outline btn-sm" data-service="Corte e nevou (R$ 160)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>
+
+                    </div>
+                      <div class="service-row">
+                        <div class="service-info">
+                            <h3>Corte com Progressiva/Botox</h3>
+                            <p>Transformação completa com corte sob medida e tratamento de alinhamento térmico (progressiva ou botox). Deixa o cabelo mais liso, disciplinado, macio e com brilho intenso.</p>
+                        </div>
+                        <div class="service-right">
+                            <span class="price">R$ 160</span>
+                            <button type="button" class="btn btn-outline btn-sm" data-service="Corte com Progressiva/Botox (R$ 160)" data-open-modal>
+                                Agendar
+                            </button>
+                        </div>
+                    </div>
+
+            
+
+
+        
+
+            </div>
+        </section>
+
+        <section id="sobre" class="section">
+            <div class="container about-box">
+                <div>
+                    <span class="eyebrow">A Experiência</span>
+                    <h2>Cuidado direto, sem pressa e com identidade</h2>
+                    <p>
+                        Um espaço escuro, acolhedor e focado no que importa: um corte bem executado,
+                        atendimento pontual e facilidade para marcar o seu horário pelo celular ou computador.
+                    </p>
+                </div>
+                <button type="button" class="btn btn-primary" data-open-modal>
+                    Garantir meu horário
+                </button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 Barbearia Raridade . Todos os direitos reservados.</p>
+            <a href="#servicos">Tabela de preços</a>
+        </div>
+    </footer>
+
+    <!-- Botão flutuante do WhatsApp -->
+    <a
+        id="whatsapp-float"
+        href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20na%20barbearia."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="whatsapp-float"
+        aria-label="Agende pelo WhatsApp"
+    >
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>Agende pelo WhatsApp</span>
+    </a>
+
+    <!-- Modal de Agendamento -->
+    <div id="booking-modal" class="modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+        <div class="modal-backdrop" data-close-modal></div>
+        <div class="modal-card">
+            <div class="modal-header">
+                <h2 id="modal-title">Agendar horário</h2>
+                <button type="button" class="modal-close" aria-label="Fechar modal" data-close-modal>
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <form id="booking-form" class="modal-form">
+                <div class="form-group">
+                    <label for="client-name">Seu nome</label>
+                    <input type="text" id="client-name" name="name" placeholder="Ex.: Lucas" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="service-select">Serviço</label>
+                    <select id="service-select" name="service">
+                        <option value="Corte Social (R$ 45)">Corte Social — R$ 45</option>
+                        <option value="Corte Degradê (R$ 50)">Corte Degradê — R$ 50</option>
+                        <option value="Corte Infantil (R$ 40)">Corte Infantil — R$ 40</option>
+                        <option value="Corte com Luzes (R$ 95)">Corte com Luzes — R$ 95</option>
+                        <option value="Corte e alisante (R$ 95)">Corte e alisante — R$ 95</option>
+                        <option value="Corte com Progressiva/botox (R$ 160)">Corte com Progressiva/botox — R$ 160</option>
+                        <option value="Corte e nevou  (R$ 160)">Corte e nevou — R$ 160</option>
+                        <option value="Quimica Progressiva/Botox (R$ 85)">Quimica Progressiva/Botox  — R$ 85</option>
+                        <option value=" Quimica Luzes (R$ 60)"> Quimica Luzes — R$ 60</option>
+                        <option value="Quimica Alisante (R$ 60)">Quimica Alisante — R$ 60</option>
+
+                    </select>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="booking-date">Data</label>
+                        <input type="date" id="booking-date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="booking-time">Horário</label>
+                        <input type="time" id="booking-time" name="time" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                    <i class="fa-brands fa-whatsapp"></i> Enviar solicitação no WhatsApp
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <script src="js/barbe.js"></script>
+</body>
+</html>
